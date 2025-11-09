@@ -71,4 +71,4 @@
   <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/e7fe30e3-8cb1-4d71-a2ff-e74336df488e" />
 </p>
 
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d62172a6-a314-438f-9462-95a86145c2d0" />
+<img alt="image" src="https://github.com/user-attachments/assets/d62172a6-a314-438f-9462-95a86145c2d0" />
