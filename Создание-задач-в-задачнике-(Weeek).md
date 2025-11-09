@@ -41,7 +41,9 @@
 1.6.	Назначаем исполнителя. Чаще всего исполнителем будет тот, кто задачу и написал, кроме пары исключений, о которых дальше.
 </p>
 
-<img width="1152" height="587" alt="image" src="https://github.com/user-attachments/assets/3903f272-f1bd-4cea-bf02-2abb43cc7868" />
+<p align="center">
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/3903f272-f1bd-4cea-bf02-2abb43cc7868" />
+</p>
 
 <p align="justify"> 
 1.8.	Прочие пункты в меню задач – опциональные. Дату/приоритет или нестандартные поля почти никто не использует, но, если хочется – потыкать можно.<br/>
@@ -64,6 +66,8 @@
 Примеры:
 </p>
 
-<img width="1152" height="587" alt="image" src="https://github.com/user-attachments/assets/98b2339e-1789-4c8c-b629-1b005a7e9e1e" />
-<img width="1152" height="587" alt="image" src="https://github.com/user-attachments/assets/7799c9d1-1465-41ec-9c93-809c523d11f0" />
-<img width="1152" height="587" alt="image" src="https://github.com/user-attachments/assets/e7fe30e3-8cb1-4d71-a2ff-e74336df488e" />
+<p align="center">
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/98b2339e-1789-4c8c-b629-1b005a7e9e1e" />
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/7799c9d1-1465-41ec-9c93-809c523d11f0" />
+  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/e7fe30e3-8cb1-4d71-a2ff-e74336df488e" />
+</p>
