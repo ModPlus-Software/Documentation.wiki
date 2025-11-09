@@ -5,7 +5,7 @@
 1.1.	Переходим в проект нужной нам задачи (в примере mpDwgBase).<br/>
 
 <p align="center">
-  <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/017d4004-f7b4-492a-b81d-569c49e4a75e" />
+  <img alt="image" src="https://github.com/user-attachments/assets/017d4004-f7b4-492a-b81d-569c49e4a75e" />
   <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/8d52e393-4228-4498-b2f4-607bc0010aad" />
   <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/3dc7ace8-5d1f-4ca6-b0e9-d07f809801c1" />
 </p>
