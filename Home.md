@@ -12,6 +12,8 @@
 
 [[Настройка ReSharper]]
 
+[[Гайд по созданию шаблонов]]
+
 ## UX/UI
 
 [Конвертеры](https://github.com/ModPlus-Software/Documentation/wiki/%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D1%80%D1%8B)
