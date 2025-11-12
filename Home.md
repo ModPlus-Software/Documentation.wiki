@@ -10,6 +10,8 @@
 
 [Сервис ResultService](https://github.com/ModPlus-Software/Documentation/wiki/%D0%A1%D0%B5%D1%80%D0%B2%D0%B8%D1%81-ResultService)
 
+[[Настройка ReSharper]]
+
 ## UX/UI
 
 [Конвертеры](https://github.com/ModPlus-Software/Documentation/wiki/%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D1%80%D1%8B)
