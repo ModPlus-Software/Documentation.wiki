@@ -64,8 +64,10 @@
 <img width="700" height="560" alt="image" src="https://github.com/user-attachments/assets/365e56a6-ba88-4d34-9447-7dbcc3d6b603" /><br/>
 </p>
 
+<p align="justify">
 5. Строки длиннее 120 знаков (с учетом отступов) разбивать везде, где возможно, про формат разбивки в «дополнительно»:<br/>
 По умолчанию стоит 120, если сбилось, то устанавливается тут:<br/>
+</p>
 
 <p align="center">
 <img width="700" height="560" alt="image" src="https://github.com/user-attachments/assets/c55ecc7c-f080-4691-bbb9-533b8ebe1b66" /><br/>
