@@ -17,6 +17,7 @@
 <p align="center">
 <a href="https://www.dropbox.com/scl/fi/l0i7q67cbofmol9cpmgxm/Settings.DotSettings?rlkey=08gp05z7b7n3mzy5yhderk65t&st=b5060mjy&dl=0)">Файл настроек</a><br/>
 <a href="https://www.dropbox.com/scl/fi/jqwyqd2j6jgtmzzq81sfu/Dictionaries.rar?rlkey=odxbjaiuzykmrzln2a0b1t5i1&st=3qrjh1hk&dl=0)">Языковые библиотеки</a><br/>
+<a href="https://www.dropbox.com/scl/fi/rrvyxbgr7soxuzj6wmtjk/Exported-2025-11-18.vssettings?rlkey=o0avysby1fjv0nojlehsdx6w2&st=ctrghi4o&dl=0">Настройки XAML Styler</a><br/>
 </p>
 Вот инструкция в картинках куда их сувать:<br/>
 
