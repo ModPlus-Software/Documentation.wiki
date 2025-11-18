@@ -29,6 +29,15 @@
 <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/212d3a8a-7a4a-4902-bdef-2c72819b8437" /><br/>
 </p>
 
+Для XAML Styler:
+
+<p align="center">
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/b90d0bfa-1364-47b2-8532-d38eb502975c" />
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/45e086e9-5988-42ff-bb2f-0a52b280a994" />
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/b2b5250e-33f2-48fe-b102-1e9196802b58" />
+<img width="900" height="700" alt="image" src="https://github.com/user-attachments/assets/aeb04cc0-b22a-48ac-9762-612ff112eb24" />
+</p>
+
 # 3. Действия для ручной настройки
 
 1. В конце файла без отступа:<br/>
